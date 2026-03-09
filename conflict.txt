@@ -1,1 +1,5 @@
-master change
+<<<<<<< HEAD
+
+======
+branch1 change
+>>>>>>> branch1
